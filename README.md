@@ -14,7 +14,7 @@ This project was developed following the **Waterfall SDLC model** (Requirements 
 
 **`input.txt` (Input):**
 ```text
--2 2 1
+-2  2 0.5 3
 ```
 *(Example: start x, end x, step h — replace with your actual input format)*
 
