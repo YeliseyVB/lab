@@ -15,6 +15,13 @@ void drawLine() {
     cout << "==================================================" << endl;
 }
 //cool
+// 
+// 
+// fffff
+// 
+// fff
+// 
+// ffff
 //?????/
 void waitAndReturn() {
     cin.clear();
