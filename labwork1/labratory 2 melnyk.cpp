@@ -14,21 +14,8 @@ void clearScreen() {
 void drawLine() {
     cout << "==================================================" << endl;
 }
-//cool
-// 
-// 
-// fffff
-// 
-// fff//
-// rrrrrrrrrr
-// 
-// ggggggg
-// 
-// 
-// ssssssssssssssssssssssssssssssss
-// 
-// ffff
-//?????/
+//
+//fffff
 void waitAndReturn() {
     cin.clear();
     cin.ignore(10000, '\n');
