@@ -2,7 +2,7 @@
 #include <fstream>
 #include <cmath>
 #include <cstdlib>
-
+//sssss
 using namespace std;
 
 void clearScreen() {
