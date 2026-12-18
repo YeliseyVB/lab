@@ -147,6 +147,9 @@
   <ItemGroup>
     <ClCompile Include="labwork1\labratory 2 melnyk.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\ss\calculator.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
